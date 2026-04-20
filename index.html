@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZeynTec — Olympos Retail Solution | Next-Gen Retail ERP</title>
+    <meta name="description" content="ZeynTec's Olympos Retail Solution — the intelligent ERP platform that empowers retail businesses with real-time analytics, seamless POS integration, and omnichannel management.">
+    <meta name="keywords" content="ZeynTec, Olympos, Retail ERP, POS, Inventory Management, Retail Solution">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Three.js Import Map -->
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://unpkg.com/three@0.164.0/build/three.module.js",
+            "three/addons/": "https://unpkg.com/three@0.164.0/examples/jsm/"
+        }
+    }
+    </script>
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ===================== NAVBAR ===================== -->
+    <nav class="navbar" id="navbar">
+        <div class="container navbar-inner">
+            <a href="#hero" class="logo" id="logo">
+                <span class="logo-icon">Z</span>
+                <span class="logo-text">Zeyn<span class="logo-accent">Tec</span></span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#features" data-en="Features" data-tr="Özellikler">Features</a></li>
+                <li><a href="#product" data-en="Product" data-tr="Ürün">Product</a></li>
+                <li><a href="#how-it-works" data-en="How It Works" data-tr="Nasıl Çalışır">How It Works</a></li>
+                <li><a href="#pricing" data-en="Pricing" data-tr="Fiyatlandırma">Pricing</a></li>
+                <li><a href="#testimonials" data-en="Testimonials" data-tr="Referanslar">Testimonials</a></li>
+                <li><a href="#contact" data-en="Contact" data-tr="İletişim">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="lang-toggle" id="langToggle" aria-label="Toggle language">
+                    <span class="lang-flag" data-en="🇬🇧" data-tr="🇹🇷">🇬🇧</span>
+                    <span class="lang-label" data-en="TR" data-tr="EN">TR</span>
+                </button>
+                <a href="#contact" class="btn btn-primary btn-nav" data-en="Request Demo" data-tr="Demo Talep Et">Request Demo</a>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="hero">
+        <canvas id="heroCanvas"></canvas>
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <div class="hero-badge" data-en="🚀 Next-Generation Retail ERP" data-tr="🚀 Yeni Nesil Perakende ERP">🚀 Next-Generation Retail ERP</div>
+            <h1 class="hero-title">
+                <span data-en="Empower Your" data-tr="Perakende">Empower Your</span><br>
+                <span class="gradient-text" data-en="Retail Empire" data-tr="İmparatorluğunuzu Güçlendirin">Retail Empire</span>
+            </h1>
+            <p class="hero-subtitle" data-en="Olympos Retail Solution unifies your inventory, POS, analytics, and supply chain into one intelligent platform — so you can focus on growing your business." data-tr="Olympos Retail Solution, envanter, POS, analitik ve tedarik zincirinizi tek bir akıllı platformda birleştirir — böylece işinizi büyütmeye odaklanabilirsiniz.">Olympos Retail Solution unifies your inventory, POS, analytics, and supply chain into one intelligent platform — so you can focus on growing your business.</p>
+            <div class="hero-ctas">
+                <a href="#contact" class="btn btn-primary btn-lg" data-en="Schedule a Demo" data-tr="Demo Planlayın">Schedule a Demo</a>
+                <a href="#product" class="btn btn-outline btn-lg" data-en="▶ Watch Overview" data-tr="▶ Genel Bakış İzle">▶ Watch Overview</a>
+            </div>
+            <div class="hero-trust">
+                <span data-en="Trusted by leading retailers worldwide" data-tr="Dünya genelinde lider perakendeciler tarafından tercih ediliyor">Trusted by leading retailers worldwide</span>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== STATS ===================== -->
+    <section class="stats" id="stats">
+        <div class="container stats-grid">
+            <div class="stat-item">
+                <span class="stat-number" data-target="500">0</span><span class="stat-suffix">+</span>
+                <span class="stat-label" data-en="Active Clients" data-tr="Aktif Müşteri">Active Clients</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number" data-target="30">0</span><span class="stat-suffix">+</span>
+                <span class="stat-label" data-en="Countries" data-tr="Ülke">Countries</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number" data-target="99">0</span><span class="stat-suffix">.9%</span>
+                <span class="stat-label" data-en="Uptime SLA" data-tr="Çalışma Süresi SLA">Uptime SLA</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number" data-target="24">0</span><span class="stat-suffix">/7</span>
+                <span class="stat-label" data-en="Expert Support" data-tr="Uzman Destek">Expert Support</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== FEATURES ===================== -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-en="Features" data-tr="Özellikler">Features</span>
+                <h2 class="section-title" data-en="Everything Your Retail Business Needs" data-tr="Perakende İşletmenizin İhtiyacı Olan Her Şey">Everything Your Retail Business Needs</h2>
+                <p class="section-desc" data-en="Olympos Retail Solution provides a comprehensive suite of tools to streamline operations, boost sales, and delight your customers." data-tr="Olympos Retail Solution, operasyonlarınızı kolaylaştırmak, satışları artırmak ve müşterilerinizi memnun etmek için kapsamlı bir araç seti sunar.">Olympos Retail Solution provides a comprehensive suite of tools to streamline operations, boost sales, and delight your customers.</p>
+            </div>
+            <div class="features-grid">
+                <!-- Feature 1 -->
+                <div class="feature-card reveal">
+                    <div class="feature-icon">
+                        <i data-lucide="package"></i>
+                    </div>
+                    <h3 data-en="Smart Inventory" data-tr="Akıllı Envanter">Smart Inventory</h3>
+                    <p data-en="Real-time stock tracking with AI-powered demand forecasting. Never miss a sale due to stockouts again." data-tr="Yapay zekâ destekli talep tahmini ile gerçek zamanlı stok takibi. Stok tükenmesi nedeniyle bir satışı kaçırmayın.">Real-time stock tracking with AI-powered demand forecasting. Never miss a sale due to stockouts again.</p>
+                </div>
+                <!-- Feature 2 -->
+                <div class="feature-card reveal">
+                    <div class="feature-icon">
+                        <i data-lucide="monitor-smartphone"></i>
+                    </div>
+                    <h3 data-en="Unified POS" data-tr="Birleşik POS">Unified POS</h3>
+                    <p data-en="Lightning-fast point-of-sale system that works across all your devices — desktop, tablet, and mobile." data-tr="Tüm cihazlarınızda çalışan hızlı satış noktası sistemi — masaüstü, tablet ve mobil.">Lightning-fast point-of-sale system that works across all your devices — desktop, tablet, and mobile.</p>
+                </div>
+                <!-- Feature 3 -->
+                <div class="feature-card reveal">
+                    <div class="feature-icon">
+                        <i data-lucide="bar-chart-3"></i>
+                    </div>
+                    <h3 data-en="Advanced Analytics" data-tr="Gelişmiş Analitik">Advanced Analytics</h3>
+                    <p data-en="Beautiful dashboards with actionable insights. Track KPIs, identify trends, and make data-driven decisions." data-tr="Aksiyon alınabilir içgörülerle güçlü panolar. KPI'ları takip edin, trendleri belirleyin ve verilere dayalı kararlar alın.">Beautiful dashboards with actionable insights. Track KPIs, identify trends, and make data-driven decisions.</p>
+                </div>
+                <!-- Feature 4 -->
+                <div class="feature-card reveal">
+                    <div class="feature-icon">
+                        <i data-lucide="truck"></i>
+                    </div>
+                    <h3 data-en="Supply Chain" data-tr="Tedarik Zinciri">Supply Chain</h3>
+                    <p data-en="End-to-end supply chain visibility. Automate purchase orders, track shipments, and optimize vendor relationships." data-tr="Uçtan uca tedarik zinciri görünürlüğü. Satın alma siparişlerini otomatikleştirin, sevkiyatları takip edin.">End-to-end supply chain visibility. Automate purchase orders, track shipments, and optimize vendor relationships.</p>
+                </div>
+                <!-- Feature 5 -->
+                <div class="feature-card reveal">
+                    <div class="feature-icon">
+                        <i data-lucide="users"></i>
+                    </div>
+                    <h3 data-en="CRM & Loyalty" data-tr="CRM & Sadakat">CRM & Loyalty</h3>
+                    <p data-en="Build lasting customer relationships with integrated CRM, loyalty programs, and personalized marketing campaigns." data-tr="Entegre CRM, sadakat programları ve kişiselleştirilmiş pazarlama kampanyaları ile kalıcı müşteri ilişkileri kurun.">Build lasting customer relationships with integrated CRM, loyalty programs, and personalized marketing campaigns.</p>
+                </div>
+                <!-- Feature 6 -->
+                <div class="feature-card reveal">
+                    <div class="feature-icon">
+                        <i data-lucide="store"></i>
+                    </div>
+                    <h3 data-en="Multi-Store Hub" data-tr="Çoklu Mağaza Merkezi">Multi-Store Hub</h3>
+                    <p data-en="Manage all your stores from a single dashboard. Centralized control with localized flexibility for each branch." data-tr="Tüm mağazalarınızı tek bir panodan yönetin. Her şube için yerelleştirilmiş esneklikle merkezi kontrol.">Manage all your stores from a single dashboard. Centralized control with localized flexibility for each branch.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== PRODUCT ===================== -->
+    <section class="product" id="product">
+        <div class="container product-inner">
+            <div class="product-visual">
+                <canvas id="productCanvas"></canvas>
+                <div class="product-glow"></div>
+            </div>
+            <div class="product-content reveal">
+                <span class="section-tag" data-en="Olympos Retail Solution" data-tr="Olympos Perakende Çözümü">Olympos Retail Solution</span>
+                <h2 class="section-title" data-en="One Platform,\nInfinite Possibilities" data-tr="Tek Platform,\nSonsuz Olasılıklar">One Platform,<br>Infinite Possibilities</h2>
+                <p class="section-desc" data-en="Olympos is designed from the ground up for modern retail. It adapts to your workflow — not the other way around." data-tr="Olympos, modern perakende için sıfırdan tasarlanmıştır. İş akışınıza uyum sağlar — tam tersi değil.">Olympos is designed from the ground up for modern retail. It adapts to your workflow — not the other way around.</p>
+                <ul class="product-checklist">
+                    <li data-en="Cloud-native architecture with 99.9% uptime" data-tr="99.9% çalışma süresi ile bulut tabanlı mimari">
+                        <i data-lucide="check-circle-2"></i>
+                        <span>Cloud-native architecture with 99.9% uptime</span>
+                    </li>
+                    <li data-en="Real-time sync across all channels" data-tr="Tüm kanallar arasında gerçek zamanlı senkronizasyon">
+                        <i data-lucide="check-circle-2"></i>
+                        <span>Real-time sync across all channels</span>
+                    </li>
+                    <li data-en="AI-powered demand forecasting & recommendations" data-tr="Yapay zekâ destekli talep tahmini ve öneriler">
+                        <i data-lucide="check-circle-2"></i>
+                        <span>AI-powered demand forecasting & recommendations</span>
+                    </li>
+                    <li data-en="Open API for seamless third-party integrations" data-tr="Sorunsuz üçüncü parti entegrasyonlar için açık API">
+                        <i data-lucide="check-circle-2"></i>
+                        <span>Open API for seamless third-party integrations</span>
+                    </li>
+                    <li data-en="Enterprise-grade security & compliance" data-tr="Kurumsal düzeyde güvenlik ve uyumluluk">
+                        <i data-lucide="check-circle-2"></i>
+                        <span>Enterprise-grade security & compliance</span>
+                    </li>
+                </ul>
+                <a href="#contact" class="btn btn-primary btn-lg" data-en="Get Started" data-tr="Başlayın">Get Started</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== HOW IT WORKS ===================== -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-en="How It Works" data-tr="Nasıl Çalışır">How It Works</span>
+                <h2 class="section-title" data-en="From Setup to Success in 3 Steps" data-tr="3 Adımda Kurulumdan Başarıya">From Setup to Success in 3 Steps</h2>
+            </div>
+            <div class="steps-timeline">
+                <div class="step-card reveal">
+                    <div class="step-number">01</div>
+                    <div class="step-icon"><i data-lucide="search"></i></div>
+                    <h3 data-en="Analyze" data-tr="Analiz Et">Analyze</h3>
+                    <p data-en="Our experts assess your current operations, identify pain points, and design a tailored implementation roadmap." data-tr="Uzmanlarımız mevcut operasyonlarınızı değerlendirir, sorunlu noktaları belirler ve özel bir uygulama yol haritası tasarlar.">Our experts assess your current operations, identify pain points, and design a tailored implementation roadmap.</p>
+                </div>
+                <div class="step-connector">
+                    <div class="connector-line"></div>
+                    <div class="connector-dot"></div>
+                </div>
+                <div class="step-card reveal">
+                    <div class="step-number">02</div>
+                    <div class="step-icon"><i data-lucide="settings"></i></div>
+                    <h3 data-en="Integrate" data-tr="Entegre Et">Integrate</h3>
+                    <p data-en="We seamlessly integrate Olympos with your existing systems — POS hardware, e-commerce, accounting, and more." data-tr="Olympos'u mevcut sistemlerinize sorunsuzca entegre ederiz — POS donanımı, e-ticaret, muhasebe ve daha fazlası.">We seamlessly integrate Olympos with your existing systems — POS hardware, e-commerce, accounting, and more.</p>
+                </div>
+                <div class="step-connector">
+                    <div class="connector-line"></div>
+                    <div class="connector-dot"></div>
+                </div>
+                <div class="step-card reveal">
+                    <div class="step-number">03</div>
+                    <div class="step-icon"><i data-lucide="trending-up"></i></div>
+                    <h3 data-en="Grow" data-tr="Büyü">Grow</h3>
+                    <p data-en="Go live with confidence. Our 24/7 support team and continuous updates ensure your business scales effortlessly." data-tr="Güvenle canlıya alın. 7/24 destek ekibimiz ve sürekli güncellemeler işletmenizin zahmetsizce büyümesini sağlar.">Go live with confidence. Our 24/7 support team and continuous updates ensure your business scales effortlessly.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== TESTIMONIALS ===================== -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-en="Testimonials" data-tr="Referanslar">Testimonials</span>
+                <h2 class="section-title" data-en="What Our Clients Say" data-tr="Müşterilerimiz Ne Diyor">What Our Clients Say</h2>
+            </div>
+            <div class="testimonials-carousel" id="testimonialsCarousel">
+                <div class="testimonial-track" id="testimonialTrack">
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text" data-en="Olympos transformed our retail operations completely. We reduced inventory costs by 35% while increasing customer satisfaction scores. The real-time analytics alone are worth every penny." data-tr="Olympos perakende operasyonlarımızı tamamen dönüştürdü. Müşteri memnuniyet puanlarını artırırken envanter maliyetlerini %35 azalttık. Sadece gerçek zamanlı analitikler bile her kuruşa değer.">"Olympos transformed our retail operations completely. We reduced inventory costs by 35% while increasing customer satisfaction scores. The real-time analytics alone are worth every penny."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">MK</div>
+                            <div>
+                                <strong>Mehmet Karaca</strong>
+                                <span>CEO, RetailMax Group</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text" data-en="Switching from our legacy system to Olympos was the best decision we made. The multi-store management hub saved us hundreds of hours per month. ZeynTec's support team is exceptional." data-tr="Eski sistemimizden Olympos'a geçiş, aldığımız en iyi karardı. Çoklu mağaza yönetim merkezi bize ayda yüzlerce saat kazandırdı. ZeynTec'in destek ekibi olağanüstü.">"Switching from our legacy system to Olympos was the best decision we made. The multi-store management hub saved us hundreds of hours per month. ZeynTec's support team is exceptional."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">SY</div>
+                            <div>
+                                <strong>Sarah Yilmaz</strong>
+                                <span data-en="COO, Fashion District" data-tr="COO, Fashion District">COO, Fashion District</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text" data-en="The AI-powered demand forecasting in Olympos is a game-changer. We've eliminated overstock issues and our supply chain runs like clockwork. Highly recommend for any growing retailer." data-tr="Olympos'taki yapay zekâ destekli talep tahmini ezber bozan bir özellik. Aşırı stok sorunlarını ortadan kaldırdık ve tedarik zincirimiz saat gibi çalışıyor. Büyüyen her perakendeci için şiddetle tavsiye ederim.">"The AI-powered demand forecasting in Olympos is a game-changer. We've eliminated overstock issues and our supply chain runs like clockwork. Highly recommend for any growing retailer."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">AO</div>
+                            <div>
+                                <strong>Ahmet Özdemir</strong>
+                                <span data-en="Director of IT, GroceryPlus" data-tr="IT Direktörü, GroceryPlus">Director of IT, GroceryPlus</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-controls">
+                    <button class="carousel-btn" id="carouselPrev" aria-label="Previous testimonial"><i data-lucide="chevron-left"></i></button>
+                    <div class="carousel-dots" id="carouselDots"></div>
+                    <button class="carousel-btn" id="carouselNext" aria-label="Next testimonial"><i data-lucide="chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== PRICING ===================== -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-en="Pricing" data-tr="Fiyatlandırma">Pricing</span>
+                <h2 class="section-title" data-en="Transparent Pricing, No Surprises" data-tr="Şeffaf Fiyatlandırma, Sürpriz Yok">Transparent Pricing, No Surprises</h2>
+                <p class="section-desc" data-en="Choose the plan that fits your business. Scale up anytime as you grow." data-tr="İşletmenize uygun planı seçin. Büyüdükçe istediğiniz zaman ölçeklendirin.">Choose the plan that fits your business. Scale up anytime as you grow.</p>
+            </div>
+            <div class="pricing-grid">
+                <!-- Starter -->
+                <div class="pricing-card reveal">
+                    <div class="pricing-header">
+                        <h3 data-en="Starter" data-tr="Başlangıç">Starter</h3>
+                        <p class="pricing-desc" data-en="Perfect for small retail shops getting started" data-tr="Başlangıç yapan küçük perakende mağazaları için mükemmel">Perfect for small retail shops getting started</p>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="price-currency">$</span>
+                        <span class="price-amount">350</span>
+                        <span class="price-period" data-en="/user/mo" data-tr="/kullanıcı/ay">/user/mo</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i data-lucide="check"></i> <span data-en="1–3 Users" data-tr="1–3 Kullanıcı">1–3 Users</span></li>
+                        <li><i data-lucide="check"></i> <span data-en="Core POS System" data-tr="Temel POS Sistemi">Core POS System</span></li>
+                        <li><i data-lucide="check"></i> <span data-en="Inventory Management" data-tr="Envanter Yönetimi">Inventory Management</span></li>
+                        <li><i data-lucide="check"></i> <span data-en="Basic Analytics Dashboard" data-tr="Temel Analitik Panosu">Basic Analytics Dashboard</span></li>
+                        <li><i data-lucide="check"></i> <span data-en="Email Support" data-tr="E-posta Desteği">Email Support</span></li>
+                        <li class="disabled"><i data-lucide="x"></i> <span data-en="Multi-Store Management" data-tr="Çoklu Mağaza Yönetimi">Multi-Store Management</span></li>
+                        <li class="disabled"><i data-lucide="x"></i> <span data-en="AI Forecasting" data-tr="Yapay Zekâ Tahmini">AI Forecasting</span></li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline btn-block" data-en="Get Started" data-tr="Başlayın">Get Started</a>
+                </div>
+                <!-- Professional -->
+                <div class="pricing-card featured reveal">
+                    <div class="pricing-badge" data-en="Most Popular" data-tr="En Popüler">Most Popular</div>
+                    <div class="pricing-header">
+                        <h3 data-en="Professional" data-tr="Profesyonel">Professional</h3>
+                        <p class="pricing-desc" data-en="For growing multi-location retailers" data-tr="Büyüyen çok lokasyonlu perakendeciler için">For growing multi-location retailers</p>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="price-currency">$</span>
+                        <span class="price-amount">299</span>
+                        <span class="price-period" data-en="/user/mo" data-tr="/kullanıcı/ay">/user/mo</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i data-lucide="check"></i> <span data-en="5–20 Users" data-tr="5–20 Kullanıcı">5–20 Users</span></li>
+                        <li><i data-lucide="check"></i> <span data-en="Everything in Starter" data-tr="Başlangıç'taki Her Şey">Everything in Starter</span></li>
+                        <li><i data-lucide="check"></i> <span data-en="Multi-Store Hub" data-tr="Çoklu Mağaza Merkezi">Multi-Store Hub</span></li>
+                        <li><i data-lucide="check"></i> <span data-en="Advanced Analytics & BI" data-tr="Gelişmiş Analitik & BI">Advanced Analytics & BI</span></li>
+                        <li><i data-lucide="check"></i> <span data-en="AI Demand Forecasting" data-tr="Yapay Zekâ Talep Tahmini">AI Demand Forecasting</span></li>
+                        <li><i data-lucide="check"></i> <span data-en="CRM & Loyalty Programs" data-tr="CRM & Sadakat Programları">CRM & Loyalty Programs</span></li>
+                        <li><i data-lucide="check"></i> <span data-en="Priority 24/7 Support" data-tr="Öncelikli 7/24 Destek">Priority 24/7 Support</span></li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary btn-block" data-en="Get Started" data-tr="Başlayın">Get Started</a>
+                </div>
+                <!-- Enterprise -->
+                <div class="pricing-card reveal">
+                    <div class="pricing-header">
+                        <h3 data-en="Enterprise" data-tr="Kurumsal">Enterprise</h3>
+                        <p class="pricing-desc" data-en="For large-scale retail operations" data-tr="Büyük ölçekli perakende operasyonları için">For large-scale retail operations</p>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="price-currency"></span>
+                        <span class="price-amount" data-en="Custom" data-tr="Özel" style="font-size:2.5rem">Custom</span>
+                        <span class="price-period" data-en="" data-tr=""></span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i data-lucide="check"></i> <span data-en="Unlimited Users" data-tr="Sınırsız Kullanıcı">Unlimited Users</span></li>
+                        <li><i data-lucide="check"></i> <span data-en="Everything in Professional" data-tr="Profesyonel'deki Her Şey">Everything in Professional</span></li>
+                        <li><i data-lucide="check"></i> <span data-en="Custom Integrations" data-tr="Özel Entegrasyonlar">Custom Integrations</span></li>
+                        <li><i data-lucide="check"></i> <span data-en="Dedicated Account Manager" data-tr="Özel Müşteri Temsilcisi">Dedicated Account Manager</span></li>
+                        <li><i data-lucide="check"></i> <span data-en="On-Premise Deployment Option" data-tr="Yerinde Dağıtım Seçeneği">On-Premise Deployment Option</span></li>
+                        <li><i data-lucide="check"></i> <span data-en="SLA-backed 99.99% Uptime" data-tr="SLA Destekli %99.99 Çalışma Süresi">SLA-backed 99.99% Uptime</span></li>
+                        <li><i data-lucide="check"></i> <span data-en="White-label Option" data-tr="Beyaz Etiket Seçeneği">White-label Option</span></li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline btn-block" data-en="Contact Sales" data-tr="Satış ile İletişim">Contact Sales</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== CTA ===================== -->
+    <section class="cta-section" id="cta">
+        <canvas id="ctaCanvas"></canvas>
+        <div class="container cta-content">
+            <h2 data-en="Ready to Transform Your Retail Business?" data-tr="Perakende İşletmenizi Dönüştürmeye Hazır mısınız?">Ready to Transform Your Retail Business?</h2>
+            <p data-en="Join 500+ retailers who chose Olympos to power their growth. Schedule a personalized demo today." data-tr="Büyümelerini güçlendirmek için Olympos'u seçen 500'den fazla perakendeciye katılın. Bugün kişiselleştirilmiş bir demo planlayın.">Join 500+ retailers who chose Olympos to power their growth. Schedule a personalized demo today.</p>
+            <div class="cta-buttons">
+                <a href="#contact" class="btn btn-white btn-lg" data-en="Schedule a Demo" data-tr="Demo Planlayın">Schedule a Demo</a>
+                <a href="#pricing" class="btn btn-outline-white btn-lg" data-en="View Pricing" data-tr="Fiyatları Göster">View Pricing</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section class="contact" id="contact">
+        <div class="container contact-inner">
+            <div class="contact-info reveal">
+                <span class="section-tag" data-en="Contact Us" data-tr="Bize Ulaşın">Contact Us</span>
+                <h2 class="section-title" data-en="Let's Talk About Your Business" data-tr="İşletmeniz Hakkında Konuşalım">Let's Talk About Your Business</h2>
+                <p class="section-desc" data-en="Fill out the form and our team will get back to you within 24 hours with a personalized solution." data-tr="Formu doldurun, ekibimiz 24 saat içinde kişiselleştirilmiş bir çözüm ile size dönecektir.">Fill out the form and our team will get back to you within 24 hours with a personalized solution.</p>
+                <div class="contact-details">
+                    <div class="contact-detail-item">
+                        <i data-lucide="mail"></i>
+                        <div>
+                            <strong>Email</strong>
+                            <span>info@zeyntec.com</span>
+                        </div>
+                    </div>
+                    <div class="contact-detail-item">
+                        <i data-lucide="phone"></i>
+                        <div>
+                            <strong data-en="Phone" data-tr="Telefon">Phone</strong>
+                            <span>+90 (212) 555 0100</span>
+                        </div>
+                    </div>
+                    <div class="contact-detail-item">
+                        <i data-lucide="map-pin"></i>
+                        <div>
+                            <strong data-en="Office" data-tr="Ofis">Office</strong>
+                            <span>Istanbul, Turkey</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <form class="contact-form reveal" id="contactForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="firstName" data-en="First Name" data-tr="Ad">First Name</label>
+                        <input type="text" id="firstName" placeholder="" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="lastName" data-en="Last Name" data-tr="Soyad">Last Name</label>
+                        <input type="text" id="lastName" placeholder="" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="email" data-en="Work Email" data-tr="İş E-postası">Work Email</label>
+                    <input type="email" id="email" placeholder="" required>
+                </div>
+                <div class="form-group">
+                    <label for="company" data-en="Company Name" data-tr="Şirket Adı">Company Name</label>
+                    <input type="text" id="company" placeholder="" required>
+                </div>
+                <div class="form-group">
+                    <label for="message" data-en="Message" data-tr="Mesaj">Message</label>
+                    <textarea id="message" rows="4" placeholder=""></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block btn-lg" id="submitBtn" data-en="Send Message" data-tr="Mesaj Gönder">Send Message</button>
+            </form>
+            <!-- Success Modal -->
+            <div class="success-modal" id="successModal">
+                <div class="success-modal-content">
+                    <div class="success-icon">✓</div>
+                    <h3 data-en="Message Sent!" data-tr="Mesaj Gönderildi!">Message Sent!</h3>
+                    <p data-en="Thank you for reaching out. Our team will contact you within 24 hours." data-tr="Bizimle iletişime geçtiğiniz için teşekkürler. Ekibimiz 24 saat içinde sizinle iletişime geçecektir.">Thank you for reaching out. Our team will contact you within 24 hours.</p>
+                    <button class="btn btn-primary" id="closeModal" data-en="Close" data-tr="Kapat">Close</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#hero" class="logo">
+                        <span class="logo-icon">Z</span>
+                        <span class="logo-text">Zeyn<span class="logo-accent">Tec</span></span>
+                    </a>
+                    <p data-en="Empowering retail businesses with intelligent technology solutions since 2015." data-tr="2015'ten beri perakende işletmelerini akıllı teknoloji çözümleri ile güçlendiriyoruz.">Empowering retail businesses with intelligent technology solutions since 2015.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+                        <a href="#" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+                        <a href="#" aria-label="GitHub"><i data-lucide="github"></i></a>
+                        <a href="#" aria-label="YouTube"><i data-lucide="youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links-col">
+                    <h4 data-en="Product" data-tr="Ürün">Product</h4>
+                    <ul>
+                        <li><a href="#features" data-en="Features" data-tr="Özellikler">Features</a></li>
+                        <li><a href="#pricing" data-en="Pricing" data-tr="Fiyatlandırma">Pricing</a></li>
+                        <li><a href="#" data-en="Integrations" data-tr="Entegrasyonlar">Integrations</a></li>
+                        <li><a href="#" data-en="Changelog" data-tr="Değişiklik Günlüğü">Changelog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-col">
+                    <h4 data-en="Company" data-tr="Şirket">Company</h4>
+                    <ul>
+                        <li><a href="#" data-en="About Us" data-tr="Hakkımızda">About Us</a></li>
+                        <li><a href="#" data-en="Careers" data-tr="Kariyer">Careers</a></li>
+                        <li><a href="#" data-en="Blog" data-tr="Blog">Blog</a></li>
+                        <li><a href="#contact" data-en="Contact" data-tr="İletişim">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-col">
+                    <h4 data-en="Resources" data-tr="Kaynaklar">Resources</h4>
+                    <ul>
+                        <li><a href="#" data-en="Documentation" data-tr="Belgeler">Documentation</a></li>
+                        <li><a href="#" data-en="API Reference" data-tr="API Referansı">API Reference</a></li>
+                        <li><a href="#" data-en="Help Center" data-tr="Yardım Merkezi">Help Center</a></li>
+                        <li><a href="#" data-en="Status" data-tr="Durum">Status</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 ZeynTec. <span data-en="All rights reserved." data-tr="Tüm hakları saklıdır.">All rights reserved.</span></p>
+                <div class="footer-legal">
+                    <a href="#" data-en="Privacy Policy" data-tr="Gizlilik Politikası">Privacy Policy</a>
+                    <a href="#" data-en="Terms of Service" data-tr="Hizmet Koşulları">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
